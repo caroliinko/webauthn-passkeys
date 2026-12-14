@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>WebAuthn &amp; Passkeys | Technologien digitaler Ökosysteme</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="language.js"></script>
+<script defer src="content.js"></script>
+<script defer src="assessment-data.js"></script>
+<script defer src="assessment.js"></script>
+<script defer src="zip.js"></script>
+<script defer src="teacher-vault.js"></script>
+<script defer src="teacher-lock.js"></script>
+<script defer src="demo.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#start"><span class="brand-symbol" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <rect x="5" y="10" width="14" height="11" rx="2"/>
+        <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>
+      </svg>
+    </span><span>WebAuthn &amp; Passkey<small>Technologie Seminar</small></span></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#start" data-nav="start">Start</a><a href="#wissen" data-nav="wissen">Wissen</a><a href="#uebungen" data-nav="uebungen">Übungen</a><a href="#feedback" data-nav="feedback">Feedback</a><a href="#ergebnisse" data-nav="ergebnisse">Meine Ergebnisse</a>
+    </nav>
+    <div class="header-tools">
+      <select id="language-select" aria-label="Sprache"><option value="de" lang="de">Deutsch</option><option value="en" lang="en">English</option></select>
+      <button class="button glossary" data-glossary><span aria-hidden="true">ⓘ</span> Glossar</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="shell" tabindex="-1"></main>
+<footer class="site-footer"><div class="shell footer-inner"><span>Carolin Kolaczek · Technologien digitaler Ökosysteme · Master Digital Design · WiSe 2026/27</span><div class="footer-links"><a href="#wissen">Fachliche Quellen <span aria-hidden="true">↗</span></a><a href="#lehrperson">Lehrendenansicht</a></div></div></footer>
+<dialog id="glossary-dialog" aria-labelledby="glossary-title">
+  <header class="dialog-top">
+    <h2 id="glossary-title">Begriff nachschlagen</h2>
+    <form method="dialog"><button class="button" type="submit" aria-label="Glossar schließen" autofocus>✕</button></form>
+  </header>
+  <div id="glossary-scroll">
+    <form class="glossary-search" id="glossary-search" role="search" aria-label="Glossar">
+      <input id="glossary-query" type="search" aria-label="Glossar durchsuchen" placeholder="z. B. Passkey oder Signatur" aria-controls="glossary-content">
+      <button class="button primary" type="submit">Suchen</button>
+    </form>
+    <p id="glossary-status" role="status"></p>
+    <dl id="glossary-content"></dl>
+  </div>
+</dialog>
+<dialog id="reset-dialog" aria-labelledby="reset-title">
+  <h2 id="reset-title">Lernstand zurücksetzen?</h2>
+  <p>Damit löschst du deine Lernantworten, Bearbeitungsarten sowie deine lokalen Angaben zu Wissenscheck und Veranstaltungsfeedback aus diesem Browser.</p>
+  <form method="dialog" class="actions"><button class="button" autofocus>Abbrechen</button><button type="button" class="button primary" id="confirm-reset">Alles zurücksetzen</button></form>
+</dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
